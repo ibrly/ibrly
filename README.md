@@ -275,7 +275,6 @@ $ gh search prs --author ibrly --merged
 | ✅ merged | [unjs/nypm](https://github.com/unjs/nypm) | [fix(cli): pass `--recreateLockFile` through to `dedupeDependencies`](https://github.com/unjs/nypm/pull/274) |
 | ✅ merged | [Station-Sciences/bot-crossing](https://github.com/Station-Sciences/bot-crossing) | [A first prompt past the transcript head still names the thread](https://github.com/Station-Sciences/bot-crossing/pull/98) |
 | ✅ merged | [Station-Sciences/bot-crossing](https://github.com/Station-Sciences/bot-crossing) | [Read every Claude CLI home and late titles; sidebar fixes](https://github.com/Station-Sciences/bot-crossing/pull/106) |
-| 🔍 in review | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | [\[All-kit\]: Resolve tsconfig paths against the config that declares them](https://github.com/drizzle-team/drizzle-orm/pull/6569) |
 | 🔍 in review | [typeorm/typeorm](https://github.com/typeorm/typeorm) | [fix: keep the @OneToOne unique constraint name when adding the join column](https://github.com/typeorm/typeorm/pull/12956) |
 
 ---
